@@ -1,0 +1,25 @@
+{
+  "name": "crm-mock-data",
+  "version": "1.0.0",
+  "description": "Mock data simulation for CRM Machine Tracking System",
+  "main": "index.js",
+  "scripts": {
+    "simulate": "node index.js",
+    "seed": "node seedData.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "axios": "^1.6.2",
+    "moment": "^2.29.4",
+    "socket.io-client": "^4.7.4"
+  },
+  "keywords": [
+    "mock-data",
+    "simulation",
+    "agriculture",
+    "machine-tracking"
+  ],
+  "author": "Smart India Hackathon 2025 Team",
+  "license": "MIT"
+}
